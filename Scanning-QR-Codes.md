@@ -5,5 +5,5 @@
    - If successful, you will see your camera stream appear and the text "No QR Code Detected."
    - If unsuccessful, you will see the error message "Access to the camera has been denied." For more information, see '[Granting Camera Permission](https://github.com/jensenhill/jensenhill.github.io/wiki/Troubleshooting#granting-camera-permission)'
 3.  Line up the QR code into the camera view. The application will automatically scan it once detected.
-> Note: If a QR code is not automatically scanned, then it means the code is illegible. For more information see '[https://github.com/jensenhill/jensenhill.github.io/wiki/Troubleshooting#unable-to-read-a-qr-code](Unable to Read a QR Code)'
+   - If a QR code is not automatically scanned, then it means the code is illegible. For more information see '[https://github.com/jensenhill/jensenhill.github.io/wiki/Troubleshooting#unable-to-read-a-qr-code](Unable to Read a QR Code)'
 
