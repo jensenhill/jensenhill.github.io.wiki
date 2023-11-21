@@ -7,8 +7,3 @@
 3.  Line up the QR code into the camera view. The application will automatically scan it once detected.
 > Note: If a QR code is not automatically scanned, then it means the code is illegible. For more information see ''
 
-# Granting Camera Permission
-
-
-
-# Unable to Read a QR Code
