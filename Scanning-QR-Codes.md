@@ -1,1 +1,14 @@
-This is a secondary page.
+# How to Scan a QR Code 
+
+1. Type our URL (`https://jensenhill.github.io`) into your chosen browser.
+2. When prompted by the browser, click "Allow" to grant camera access. This is required for the application to see the QR code.
+   - If successful, you will see your camera stream appear and the text "No QR Code Detected."
+   - If unsuccessful, you will see the error message "Access to the camera has been denied." For more information, see ''
+3.  Line up the QR code into the camera view. The application will automatically scan it once detected.
+> Note: If a QR code is not automatically scanned, then it means the code is illegible. For more information see ''
+
+# Granting Camera Permission
+
+
+
+# Unable to Read a QR Code
