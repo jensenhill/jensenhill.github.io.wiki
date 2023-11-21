@@ -1,10 +1,10 @@
-Welcome to the QR Inspector Wiki page. Select a page below to find more information about using this tool.
+# Welcome to the QR Inspector Wiki
+
+What is QR Inspector
+
+What is the Wiki for?
 
 ***
-
-
-
-
-
-
+### Section 1
+### Section 2
 ***
