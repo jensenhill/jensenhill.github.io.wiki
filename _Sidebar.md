@@ -1,10 +1,10 @@
 # :calling: Getting Started
-### [Scanning QR Codes](https://github.com/jensenhill/jensenhill.github.io/wiki/Scanning-QR-Codes#how-to-scan-a-qr-code)
+### [Scanning QR Codes](https://github.com/jensenhill/jensenhill.github.io/wiki/Getting-Started#how-to-scan-a-qr-code)
 
 # :warning: Troubleshooting
-### [Granting Camera Permission](https://github.com/jensenhill/jensenhill.github.io/wiki/Scanning-QR-Codes#how-to-scan-a-qr-code)
+### [Granting Camera Permission](https://github.com/jensenhill/jensenhill.github.io/wiki/Troubleshooting#granting-camera-permission)
 
-### [Unable to Read a QR Code](https://github.com/jensenhill/jensenhill.github.io/wiki/Scanning-QR-Codes#how-to-scan-a-qr-code)
+### [Unable to Read a QR Code](https://github.com/jensenhill/jensenhill.github.io/wiki/Troubleshooting#unable-to-read-a-qr-code)
 
 ## :globe_with_meridians: Open QR Inspector:
 
