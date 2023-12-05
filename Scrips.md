@@ -29,7 +29,7 @@ This JavaScript file contains three functions that are responsible for handling 
 >  12 | Text
 
 * `outputType()` - takes the string version of the data and writes it to the HTML element with iD `data-type`.
-* `specialCharacters()` - URIs may have encoded special characters. This function replaces any special characters with their ASCII character.
+* `specialCharacters()` - replaces ASCII encoding references in `codeData` with their ASCII character.
 
 
 # Diagram
