@@ -10,7 +10,7 @@ This JavaScript file contains three functions that are responsible for handling 
   * Each case statement will:
     * Call the function `outputType()` to inform the user which data type has been decoded.
     * Output the actual data appropriately.
-* `findType()` - takes the data decoded from the QR code (`codeData`) and runs 12 substring tests on the first series of characters. These characters will contain the information that tells us the type of data decoded, so we can simply compare it to a series of pre-defined strings. (e.g. decoded SMS messages must start with the six characters "SMSTO:"). A corresponding integer is returned to the `outputData()` function.
+* `findType()` - takes the data decoded from the QR code (`codeData`) and runs 12 substring tests on the first series of characters. These characters will contain the information that tells us the type of data decoded, so we can simply compare it to a series of pre-defined strings. (e.g. decoded SMS messages must start with the six characters `SMSTO:`). A corresponding integer is returned to the `outputData()` function.
 
 >  Data Type | Integer Returned 
 > -- | --
