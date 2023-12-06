@@ -12,21 +12,21 @@ This JavaScript file contains three functions that are responsible for handling 
     * Output the actual data appropriately.
 * `findType()` - takes the data decoded from the QR code (`codeData`) and runs 12 substring tests on the first series of characters. These characters will contain the information that tells us the type of data decoded, so we can simply compare it to a series of pre-defined strings. (e.g. decoded SMS messages must start with the six characters `SMSTO:`). A corresponding integer is returned to the `outputData()` function.
 
->  Data Type | Integer Returned 
-> -- | --
-> 0 | URL
->  1 | Email
->  2 | Telephone Number
->  3 | EPC
->  4 | SMS
->  5 | Maps
->  6 | Calendar
->  7 | Wi-Fi
->  8 | Bookmark
->  9 | Bit Coin
->  10 | vCard
->  11 | MeCard
->  12 | Text
+>  Data Type | Integer Returned | URI | Example
+> -- | -- | -- | --
+> 0 | URL | WWW / HTTP / HTTPS | HTPPS://GITHUB.COM
+>  1 | Email | MATMSG / MAILTO | MATMSG:TO:john@doe.com;SUB:Important Email;BODY:Important text.;;
+>  2 | Telephone Number | TEL | TEL:0000
+>  3 | EPC | BCD | BCD\n001\n1\nSCT\nBPOTBEB1\nRed Cross of Belgium\nBE72000000001616\nEUR1
+>  4 | SMS | SMS / SMSTO / MMS / MMSTO | sms:9052091223:Important message
+>  5 | Maps | GEO | GEO:10.00000,-10.00000,0
+>  6 | Calendar | BEGIN:VEVENT | BEGIN:VEVENT\nSUMMARY:Important event\nLOCATION:London\nDTSTART:20231207T120000\nDTEND:20231207T120000 DESCRIPTION:Important description\nEND:VEVENT
+>  7 | Wi-Fi | WIFI | WIFI:T:WPA;S:TP-Link_015040;P:sISl94&(8Akl;H:true;;
+>  8 | Bookmark | MEBKM
+>  9 | Bit Coin | BITCOIN
+>  10 | vCard | BEGIN:VCARD
+>  11 | MeCard | MECARD
+>  12 | Text | N/A
 
 * `outputType()` - takes the string version of the data and writes it to the HTML element with iD `data-type`.
 
