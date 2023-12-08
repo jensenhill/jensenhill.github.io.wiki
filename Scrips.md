@@ -22,7 +22,7 @@ This JavaScript file contains three functions that are responsible for handling 
 >  5 | Maps | GEO | GEO:10.00000,-10.00000,0
 >  6 | Calendar | BEGIN:VEVENT | BEGIN:VEVENT\nSUMMARY:Important event\nLOCATION:London\nDTSTART:20231207T120000\nDTEND:20231207T120000 DESCRIPTION:Important description\nEND:VEVENT
 >  7 | Wi-Fi | WIFI | WIFI:T:WPA;S:TP-Link_015040;P:sISl94&(8Akl;H:true;;
->  8 | Bookmark | MEBKM
+>  8 | Market | MARKET
 >  9 | Bit Coin | BITCOIN
 >  10 | vCard | BEGIN:VCARD
 >  11 | MeCard | MECARD
