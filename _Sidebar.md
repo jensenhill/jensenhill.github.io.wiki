@@ -6,6 +6,8 @@
 
 ### [Unable to Read a QR Code](https://github.com/jensenhill/jensenhill.github.io/wiki/Troubleshooting#unable-to-read-a-qr-code)
 
+### [Supported Devices & Browsers](https://github.com/jensenhill/jensenhill.github.io/wiki/Supported-Devices-&-Browsers)
+
 ## :globe_with_meridians: Open QR Inspector:
 
 ### [https://jensenhill.github.io](https://jensenhill.github.io)
