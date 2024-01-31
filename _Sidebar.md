@@ -1,6 +1,8 @@
 # :calling: Getting Started
 ### [Scanning QR Codes](https://github.com/jensenhill/jensenhill.github.io/wiki/Getting-Started#how-to-scan-a-qr-code)
 
+### [Privacy](https://github.com/jensenhill/jensenhill.github.io/wiki/Privacy)
+
 # :warning: Troubleshooting
 ### [Granting Camera Permission](https://github.com/jensenhill/jensenhill.github.io/wiki/Troubleshooting#granting-camera-permission)
 
