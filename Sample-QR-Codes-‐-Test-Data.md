@@ -1,3 +1,5 @@
+# Examples (all supported types)
+
 | Type of Data | Decoded Data | QR Code |
 | ------------ | ------------------- | ------- |
 | URL | https://www.plymouth.ac.uk/  | ![image](https://github.com/jensenhill/jensenhill.github.io/assets/91635059/ba000675-823a-46ad-a843-922550d1a82e) |
