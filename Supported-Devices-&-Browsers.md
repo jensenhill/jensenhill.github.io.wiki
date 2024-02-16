@@ -11,7 +11,7 @@
 # Supported Browsers
 * QR Inspector is supported on major browsers running the latest versions. We can confirm that the application will work on:
 
-  * Firefox - 122
+  * Firefox - 122 (most tested browser)
   * Microsoft Edge - 121
   * Google Chrome - 121
   * Opera - 107
