@@ -17,4 +17,3 @@
   * Opera - 107
   * Vivaldi - 6.5
 
-* Note: Yandex (web browser) is not supported.
