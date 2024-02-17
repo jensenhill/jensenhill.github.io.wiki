@@ -1,7 +1,20 @@
+# `qr-export.js`
+
+This JavaScript file contains the program code for the post-scan menu. One button exports the QR code's decoded data via email. It opens the email client and reads the data from the QR Data container, line-by-line, before appending it to an email with the date of scan. The other button will allow the user to scan a new code; it executes the `restart()` function in qr-scanner.js.
+
+
+# `qr-history.js`
+
+This JavsScript file contains the program code responsible for the QR History function (display of all previously scanned QR codes). It needs to both store a code once one is successfully scanned (`storeCode()`) and print all stored codes (`displayCodes()`) on start-up.
+
+QR code data is stored in a flat file on the browser (Local Storage), so users keep their data between uses.
+
 # `qr-scanner.js`
 This JavaScript file contains the core function `startCamera()`, which is responsible for starting the camera stream, reading a QR code and calling the `outputData()` function.
 
 It acts as the main script file, importing `outputData()`, `findType()` and `outputType()` from the external JavaScript file `qr-output.js`.
+
+It also contains the `restart()` procedure which will restart the script after resetting the relevant variables and elements to their original state.
 
 # `qr-output.js`
 This JavaScript file contains three functions that are responsible for handling the QR code data and displaying it on the application.
@@ -34,6 +47,9 @@ This JavaScript file contains three functions that are responsible for handling 
 >  17 | Text | N/A
 
 * `outputType()` - takes the string version of the data and writes it to the HTML element with iD `data-type`.
+* `outputURL()` - outputs the URL to the user, as a clickable hyperlink. If the URL is scanned and categorised as malicious, then the user is prompted to confirm they wish to proceed. Otherwise, the new tab will open automatically once clicked.
+* `outputRaw()` - outputs the decoded data (before formatting) to a `details` container.
 
+# `url-scan.js`
 
-# Diagram
+This JavaScript file contains the program code for 
