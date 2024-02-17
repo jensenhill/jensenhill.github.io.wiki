@@ -21,7 +21,6 @@
 | Dash | dash:XpESxaUmonkq8RaLLp46Brx2K39ggQe226?amount=18&message=Happy Anniversary | ![image](https://github.com/jensenhill/jensenhill.github.io/assets/91635059/59e13182-8d93-416a-ada4-14ec5ad3ca38) |
 | Text | Welcome to COMP1004 | ![image](https://github.com/jensenhill/jensenhill.github.io/assets/91635059/fe2ff35f-e21c-44d3-ab5a-96efa8953111) |
 
-https://qr-code-scanner.net/#paste
 
 # Testing Malicious URLs
 You can generate a URL QR code with this website: https://www.qr-code-generator.com/.
