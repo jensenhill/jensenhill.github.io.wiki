@@ -25,6 +25,6 @@
 # Testing Malicious URLs
 You can generate a URL QR code with this website: https://www.qr-code-generator.com/.
 
-You can find a list of malicious sites here: https://github.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites/blob/master/.dev-tools/_strip_domains/domains.txt.
+You can find a list of dangerous and malicious sites here: https://github.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites/blob/master/.dev-tools/_strip_domains/domains.txt.
 
 > Of course, be careful when testing this data and consider using a secure environment (VM).
