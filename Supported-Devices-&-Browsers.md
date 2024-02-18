@@ -16,4 +16,7 @@
   * Google Chrome - 121
   * Opera - 107
   * Vivaldi - 6.5
+  * Safari (macOS) - 17.3
+  * Safari (iOS) - 17.3
+  * Safari (iPadOS) - 16.1
 
