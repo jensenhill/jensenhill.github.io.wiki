@@ -52,4 +52,8 @@ This JavaScript file contains three functions that are responsible for handling 
 
 # `url-scan.js`
 
-This JavaScript file contains the program code for 
+This JavaScript file contains the program code for scanning a URL for malware and Cyrillic characters. It contains functions that output the scan results with a risk rating and detailed breakdown/table.
+
+The risk rating is calculated using the number of engines reporting the URL to be "suspicious" and "malicious". Each engine is given an equal weighting of 0.2 (20%) for malicious and 0.1 (10%) for suspicious. The score uses the logarithm of this count (plus one) to adjust the risk score, so that the increase in risk is not proportionate to the increase in triggered engines. A positive Cyrillic test will increase the score by 0.4 (+40%).
+
+This file should also contain the API key for the VirusTotal API (line 2). You can read more about this requirement on the [Installation page](https://github.com/jensenhill/jensenhill.github.io/wiki/Getting-Started#modifying-the-program-code).
