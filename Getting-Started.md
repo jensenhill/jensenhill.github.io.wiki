@@ -1,4 +1,5 @@
-### Installation
+**Installation**
+
 The application must be run on a server; it uses JavaScript modules, which require the HTTP(S) protocol. Below, you can find instructions for `Installing VS Code`, `Modifying the program code` and `Running the live server on VS Code`. You do not have to use VS Code to implement a live server, but it is recommended.
 
 If you do not need the instructions on setting up VS Code or Live Server, then please pay particular attention to `Modifying the program code`. The application will not work without adding the API key.
