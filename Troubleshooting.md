@@ -11,9 +11,11 @@ If you are receiving the "```Access to the camera has been denied```" or "```Awa
 * **Update the browser**: QR Inspector is designed to work on the latest browser version for improved stability and security. Check to see if your browser is up to date, as outdated versions may experience issues accessing the camera.
 * If the steps above fail, then you can try searching for instructions specific to your browser and/or device online. 
 
+![image](https://github.com/jensenhill/jensenhill.github.io/assets/91635059/c745c9b8-e9b3-413e-87a2-13ec9e0ce380)
+
 # Unable to Read a QR Code
 
-If you are receiving the "```QR Code not detected```" error message, this suggests that the QR code is illegible. This could be for one of two reasons:
+If you are still receiving the "```Searching for a QR Code```" message, this suggests that the QR code is illegible. This could be for one of two reasons:
 
 1. **The QR code is not valid**. Part of the code may be missing, corrupt or incorrectly generated. In this case, QR Inspector (et al.) will be unable to read the code.
 2. **The QR code is not clearly visible**. There are certain conditions which can make it harder for scanners to read the codes, so ensure that:
@@ -21,5 +23,6 @@ If you are receiving the "```QR Code not detected```" error message, this sugges
    - the code is not overexposed. This can be particularly problematic with codes printed on glossy paper.
    - the entire code is placed within the camera view.
    - the code is not too far away. Aim to fill the majority of the camera view.
+   - the resolution is too low. This can be particularly problematic with codes displayed on screens.
 
 > QR Inspector will continue to try and scan a QR code until one is detected. You do **not** need to refresh the page.
