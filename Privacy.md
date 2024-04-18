@@ -12,3 +12,5 @@
 
 
 _The information provided on this page is for general information purposes only._
+
+**Update 18/04/2024**: VirusTotal's Terms of Use & Privacy Notice is being updated on the 28th July 2024. You can see this updated Privacy Notice [here](https://cloud.google.com/terms/secops/privacy-notice).
